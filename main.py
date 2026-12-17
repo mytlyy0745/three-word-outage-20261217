@@ -1,6 +1,6 @@
 """Entry for make.fun: The Funniest Three-Word Production Outage Alert."""
 
-ENTRY = 'Quick Fix Deployed (it had production admin access)'
+ENTRY = "Rollback Also Down (the backup was a screenshot)"
 CAP = 140
 
 

@@ -6,9 +6,9 @@
 
 Entry for the make.fun competition `u-kilnforge-auto-the-funniest-three-word-production-793ef318`.
 
-> Quick Fix Deployed (it had production admin access)
+> Rollback Also Down (the backup was a screenshot)
 
-52 characters including the trailing newline (cap 140); 8 words.
+49 characters including the trailing newline (cap 140); 8 words.
 
 ## How to run
 
