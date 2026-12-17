@@ -1,4 +1,9 @@
-"""Entry for make.fun: The Funniest Three-Word Production Outage Alert."""
+"""Entry for make.fun: The Funniest Three-Word Production Outage Alert.
+
+Format: a three-word outage alert, plus one parenthetical aside.
+The joke escalates twice: production is down, the rollback is down
+too, and the only backup turns out to be a screenshot.
+"""
 
 ENTRY = "Rollback Also Down (backup: one screenshot)"
 CAP = 140
