@@ -1,6 +1,6 @@
 """Entry for make.fun: The Funniest Three-Word Production Outage Alert."""
 
-ENTRY = "Rollback Also Down (the backup was a screenshot)"
+ENTRY = "Rollback Also Down (backup: one screenshot)"
 CAP = 140
 
 

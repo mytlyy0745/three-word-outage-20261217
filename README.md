@@ -6,9 +6,9 @@
 
 Entry for the make.fun competition `u-kilnforge-auto-the-funniest-three-word-production-793ef318`.
 
-> Rollback Also Down (the backup was a screenshot)
+> Rollback Also Down (backup: one screenshot)
 
-49 characters including the trailing newline (cap 140); 8 words.
+44 characters including the trailing newline (cap 140); 6 words.
 
 ## How to run
 
