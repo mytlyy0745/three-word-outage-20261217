@@ -6,11 +6,12 @@
 
 Entry for the make.fun competition `u-kilnforge-auto-the-funniest-three-word-production-793ef318`.
 
-> Rollback Also Down (backup: one screenshot)
+> Rollback Also Down (only backup: screenshot of this alert)
 
-44 characters including the trailing newline (cap 140). A three-word
+59 characters including the trailing newline (cap 140). A three-word
 alert — the rollback is down too — plus a parenthetical reveal that
-the only backup is one screenshot.
+the only backup is a screenshot of the alert itself: a perfect record
+of the disaster, and no way out of it.
 
 ## How to run
 

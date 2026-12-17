@@ -2,10 +2,11 @@
 
 Format: a three-word outage alert, plus one parenthetical aside.
 The joke escalates twice: production is down, the rollback is down
-too, and the only backup turns out to be a screenshot.
+too, and the only backup is a screenshot of this very alert — a
+perfect record of the disaster, and no way out of it.
 """
 
-ENTRY = "Rollback Also Down (backup: one screenshot)"
+ENTRY = "Rollback Also Down (only backup: screenshot of this alert)"
 CAP = 140
 
 
